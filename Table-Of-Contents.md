@@ -1,1 +1,1 @@
-Welcome to the MessageContentAnalyzer wiki!
+Link to FAQ
