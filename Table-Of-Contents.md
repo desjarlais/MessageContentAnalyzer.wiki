@@ -1,1 +1,1 @@
-Link to FAQ
+Link to [FAQ](https://github.com/desjarlais/MessageContentAnalyzer/wiki/Frequently-Asked-Questions-(FAQ))
